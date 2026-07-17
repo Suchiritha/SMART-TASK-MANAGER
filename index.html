@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Smart Task Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com"> 
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+
+    <header>
+
+        <div class="logo">
+            <i class="fa-solid fa-list-check"></i>
+            <h1>Smart Task Manager</h1>
+        </div>
+
+        <button id="themeBtn">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+
+    </header>
+
+    <!-- Statistics -->
+
+    <section class="stats">
+
+        <div class="card">
+            <h3>Total Tasks</h3>
+            <h2 id="totalTasks">0</h2>
+        </div>
+
+        <div class="card completed">
+            <h3>Completed</h3>
+            <h2 id="completedTasks">0</h2>
+        </div>
+
+        <div class="card pending">
+            <h3>Pending</h3>
+            <h2 id="pendingTasks">0</h2>
+        </div>
+
+    </section>
+
+    <!-- Progress -->
+
+    <section class="progress-section">
+
+        <div class="progress-text">
+            <span>Task Progress</span>
+            <span id="progressPercent">0%</span>
+        </div>
+
+        <div class="progress-bar">
+
+            <div class="progress-fill" id="progressFill"></div>
+
+        </div>
+
+    </section>
+
+    <!-- Search -->
+
+    <section class="search-box">
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search tasks..."
+        >
+
+    </section>
+
+    <!-- Filter -->
+
+    <section class="filters">
+
+        <button class="filter active" data-filter="all">
+            All
+        </button>
+
+        <button class="filter" data-filter="completed">
+            Completed
+        </button>
+
+        <button class="filter" data-filter="pending">
+            Pending
+        </button>
+
+    </section>
+
+    <!-- Form -->
+
+    <section class="task-form">
+
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="Enter Task..."
+        >
+
+        <select id="priority">
+
+            <option value="High">High</option>
+
+            <option value="Medium">
+                Medium
+            </option>
+
+            <option value="Low">
+                Low
+            </option>
+
+        </select>
+
+        <input
+            type="date"
+            id="dueDate"
+        >
+
+        <button id="addTask">
+            <i class="fa-solid fa-plus"></i>
+            Add Task
+        </button>
+
+    </section>
+
+    <!-- Task List -->
+
+    <section>
+
+        <div id="taskList">
+
+        </div>
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
